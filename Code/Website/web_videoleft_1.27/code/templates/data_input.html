@@ -1,0 +1,40 @@
+<!-- 数据上传的页面 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据输入</title>
+    <link rel="stylesheet" type="text/css" href= "{{ url_for('static', filename = 'css/index.css') }}">
+    <link rel="stylesheet" type="text/css" href= "{{ url_for('static', filename = 'css/main.css') }}">
+</head>
+
+<body>
+
+    <div class="topest">
+        <img class="logo" src="{{ url_for('static', filename = 'img/图片占位.png') }}">
+    </div>
+
+    <div class="nav">
+        <a href="/main" >首页</a>
+        <a href="/data_input" class="on">数据分析</a>
+        <a href="/videos">推荐视频</a>
+        <a href="/communicate">联系我们</a>
+    </div>
+
+    
+
+    <div class="container">
+        <div class="upload">
+            <h1>请上传泳姿数据</h1>
+            <div id="dropZone">拖拽 Excel 文件到这里上传</div>
+            <input type="file" id="fileInput" accept=".xlsx, .xls,.csv">
+            <div id="status"></div>
+        </div>
+
+    </div>
+</body>
+
+<script src="{{ url_for('static', filename = 'js/upload.js') }}"></script>
+
+</html>

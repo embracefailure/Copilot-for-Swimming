@@ -1,0 +1,82 @@
+<!-- 这是人工智能回答调用板 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href= "{{ url_for('static', filename = 'css/dashboard.css') }}">
+    <style>
+        :root {--chat-area-background-image: url('{{ url_for('static', filename='img/蛙泳.jpg') }}');
+}
+    </style>
+    <title>泳姿智能助手</title>
+</head>
+<body>
+
+<!-- 以下是三个函数的主体 -->
+    <div class="container">
+        <div class="chat-area">
+            <h1>AI专业泳姿纠正助手</h1>
+            <div class="chat-log">
+                <!-- 遍历所有消息，如果是用户则给出用户类型的消息，否则给出自己的消息 -->
+                {% for message in chat_log %}
+                {% if message %}
+                {% if message.role == 'user' %}
+                <div class="message user-message">{{ message.role }}:<br />{{ message.content }}</div>
+                {% elif message.role == 'assistant' %}
+                <div class="message bot-message">{{ message.role }}:<br />{{ message.content }}</div>
+                {% endif %}
+                {% endif %}
+                {% endfor %}
+            </div>
+
+            <div class="input-container">
+                <!-- 对文本框进行限制输入 -->
+                <input type="text" id="content" name="user_message" placeholder="Type your message here..."
+                    autocomplete="off" autofocus required>
+                <!-- 用来发送的按钮 -->
+                <input id="send" type="submit" value="Send">
+                <!-- 用来清空 -->
+                <button class="refresh-button" onclick="refreshChat()">Refresh</button>
+            </div>
+        </div>
+
+        <div class="right-container">
+            <div class="prediction-area">
+                <h1>动作结果预测：</h1>
+                <div class="prediction-result">
+                    <!-- 把result当做html来渲染 是Vue的语法  pr是存储预测结果的vue语法-->
+                    <p>{{ prediction_result | safe }}</p>
+                    <!-- 返回上一个部分 -->
+                    <a class="back_button" href="/">Back to Input</a>
+                </div>
+            </div>
+            <div class="recommendation-area">
+                <h1>推荐学习视频</h1>
+                <div class="recommendation-content">
+                    <ul>
+                        <!-- 如果列表中有对应的连接 循环输出 显示出来点击后可以跳转到新页面-->
+                        {% for video in video_links %}
+                        <div class="video-info">
+                            <a class="no_underline_jump" href="{{ video.link }}" target="_blank">
+                                <img src="{{ video.cover }}" alt="{{ video.title }}" class="video-cover">
+                                <h3 class="title">{{ video.title }}</h3>
+                                <!-- <h3>{{ video.cover }}</h3>
+                                <h3>{{ video.link }}</h3> -->
+                            </a>
+                        </div>
+                        {% endfor %}
+                    
+                    </ul>
+                    <!-- 推荐的话语 -->
+                    <p>{{ recommendation_content | safe }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+<script src="{{ url_for('static', filename = 'js/dashboard.js') }}"></script>
+
+</html>

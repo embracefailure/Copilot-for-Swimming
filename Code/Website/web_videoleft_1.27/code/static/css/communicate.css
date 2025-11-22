@@ -1,0 +1,63 @@
+/* 图片展示区域样式 */
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.image-card {
+    width: calc(100% / 3 - 20px);
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.image-card:hover {
+    transform: translateY(-10px);
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-caption {
+    text-align: center;
+    padding: 10px;
+    background-color: #f8f8f8;
+}
+
+/* 按钮样式 */
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.upload-button, .download-button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.upload-button {
+    background-color: #4CAF50; /* 上传按钮颜色 */
+}
+
+.download-button {
+    background-color: #2196F3; /* 下载按钮颜色 */
+}
+
+.upload-button:hover {
+    background-color: #45a049;
+}
+
+.download-button:hover {
+    background-color: #0b7dda;
+}

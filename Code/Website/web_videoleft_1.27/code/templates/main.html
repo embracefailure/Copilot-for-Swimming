@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页</title>
+    <link rel="stylesheet" type="text/css" href= "{{ url_for('static', filename = 'css/main.css') }}">
+</head>
+<body>
+
+    <div class="topest">
+        <img class="logo" src="{{ url_for('static', filename = 'img/图片占位.png') }}">
+    </div>
+
+<!-- 顶上的边侧栏拓展 -->
+<div class="nav">
+    <a href="/main" class="on">首页</a>
+    <a href="/data_input">数据分析</a>
+    <a href="/videos">推荐视频</a>
+    <a href="/communicate">联系我们</a>
+</div>
+
+
+<!-- 尝试做一下图片滚动播放器 -->
+    <div class="box" id="box">
+        <div class="inner">
+            <!--轮播图-->
+            <ul class="turn">
+                <li><a href="{{ url_for('static', filename = 'video/呼吸.mp4') }}"><img src="{{ url_for('static', filename = 'img/呼吸.png') }}" alt=""></a></li>
+                <li><a href="{{ url_for('static', filename = 'video/躯干.mp4') }}"><img src="{{ url_for('static', filename = 'img/躯干.png') }}" alt=""></a></li>
+                <li><a href="{{ url_for('static', filename = 'video/手臂.mp4') }}"><img src="{{ url_for('static', filename = 'img/手臂.png') }}" alt=""></a></li>
+                <li><a href="{{ url_for('static', filename = 'video/腿部.mp4') }}"><img src="{{ url_for('static', filename = 'img/腿部.png') }}" alt=""></a></li>
+            </ul>
+            <ol class="bar">
+                <!-- 小按钮数量无法确定，由js动态生成 -->
+            </ol>
+            <!--左右焦点-->
+            <div id="arr">
+                <span id="left"> <</span>
+                <span id="right">></span>
+            </div>
+        </div>
+    </div>
+
+
+<script src="{{ url_for('static', filename = 'js/picture_roll.js') }}"></script>
+
+<!-- 以下是页面的主体功能 -->
+<div class="mainpart">
+    <div class="mainpart_left"></div>
+
+    <div class="mainpart_middle">
+        <div class="show_content">
+            <h1>作者寄语</h1>
+            <p>本网站致力于为广大游泳爱好者提供一个学习交流游泳技能的平台。我们深知游泳对于身体健康和生命安全的重要性，因此我们希望通过这个平台，让更多的人能够掌握正确的游泳技巧，提高游泳水平，享受游泳带来的乐趣。</p>
+
+            <p>我们强调，本网站的所有内容，包括文字、图片、视频等，均受版权保护，未经本网站明确书面许可，任何单位和个人不得以任何方式盗用、复制、传播、展示、镜像、上传、下载本网站的任何内容。对于违反者，我们将依法追究其法律责任。</p>
+
+            <p>本网站所提供的内容，仅供参考和学习之用，不构成任何游泳教学的建议或指导。游泳是一项高风险运动，建议您在专业教练的指导下进行游泳学习和训练，确保自身安全。</p>
+
+            <p>我们承诺，本网站将严格遵守国家法律法规，尊重用户隐私，不泄露用户个人信息。同时，我们也将努力提高网站服务质量，为用户提供更好的使用体验。</p>
+
+            <p>最后，我们再次提醒，未经本网站允许，严禁盗用本网站任何内容。如您发现任何侵犯本网站版权的行为，请及时与我们联系，我们将依法予以处理。</p>
+
+            <p>谢谢您的理解和支持，祝您在本网站学习游泳技能的过程中，收获满满，快乐多多。</p>
+
+        </div>
+
+    </div>
+
+    <div class="mainpart_right"></div>
+    
+</div>
+
+
+</body>
+</html>

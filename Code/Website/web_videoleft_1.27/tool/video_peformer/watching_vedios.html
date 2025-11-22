@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>视频播放器</title>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="watching_vedios.js" type="text/javascript" charset="utf-8"></script>
+        <link rel="stylesheet" type="text/css" href="watching_vedios.css"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+	</head>
+	<body>
+	<h3 class="playerTitle">视频播放器</h3>
+	<div class="player">
+		
+		<video id="video" >
+			<source src="../vedio/vedio_test_01.mp4" type="video/mp4">
+			<source src="../vedio/vedio_test_02.mp4" type="video/mp4">
+			<source src="../vedio/vedio_test_03.mp4" type="video/mp4">
+			<source src="../vedio/vedio_test_04.mp4" type="video/mp4">
+		</video>
+		
+		<div id="controls" class="controls">
+			<!--播放/暂停按钮-->
+			<a href="javascript:;" class="switch fa fa-play"></a>
+			<!--最大化按钮-->
+			<a href="javascript:;" class="expand fa fa-expand"></a>
+			<!--进度条哦-->
+			<div class="progress">
+				<!--响应事件-->
+				<div class="bar"></div>
+				<!--已加载-->
+				<div class="loaded"></div>
+				<div class="elapse"></div>
+			</div>
+			<div class="time">
+				<span class="currentTiime">00:00:00</span>
+				\
+				<span class="totalTime">00:00:00</span>
+			</div>
+		</div>
+	</div>
+	</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href= "{{ url_for('static', filename = 'css/main.css') }}">
+    <link rel="stylesheet" type="text/css" href= "{{ url_for('static', filename = 'css/videos.css') }}">
+    <title>教学视频</title>
+</head>
+<body>
+    <div class="topest">
+        <img class="logo" src="{{ url_for('static', filename = 'img/图片占位.png') }}">
+    </div>
+
+    <!-- 顶上的边侧栏拓展 -->
+    <div class="nav">
+        <a href="/main">首页</a>
+        <a href="/data_input">数据分析</a>
+        <a href="/videos" class="on">推荐视频</a>
+        <a href="/communicate">联系我们</a>
+    </div>
+
+    <h1 class="lettertype">自由泳：</h1>
+    <!-- 1个种类的video的div -->
+    <div class="video_type">
+        <hr>
+        <div class="single_video"> 
+            <!-- <a herf="./video_peformer/watching_videos.html"> -->
+            <a href="{{ url_for('static', filename = 'video/呼吸.mp4') }}"><img class="cover" src="{{ url_for('static', filename = 'img/呼吸.png') }}" alt="视频01"></a>
+            <!-- </a> -->
+            <div class="introduction">
+                <a href="{{ url_for('static', filename = 'video/呼吸.mp4') }}"><h1>自由泳的呼吸的基本技巧</h1></a>
+                <br>
+                <h3 class="intro_text">自由泳呼吸的基本技巧是在划水过程中，将头部轻微转动至水面以上，快速吸气，然后迅速转回水中，在水中用鼻或口均匀呼气。</h3>
+            </div>
+        </div>
+
+        <hr>
+        <div class="single_video"> 
+            <!-- <a herf="./video_peformer/watching_videos.html"> -->
+            <a href="{{ url_for('static', filename = 'video/躯干.mp4') }}"><img class="cover" src="{{ url_for('static', filename = 'img/躯干.png') }}" alt="视频01"></a>
+            <!-- </a> -->
+            <div class="introduction">
+                <a href="{{ url_for('static', filename = 'video/躯干.mp4') }}"><h1>自由泳躯干动作技巧</h1></a>
+                <br>
+                <h3 class="intro_text">自由泳躯干动作技巧是保持身体侧面平稳滚动，以减少阻力，同时通过核心力量驱动腿部打水和手臂划水。</h3>
+            </div>
+        </div>
+
+        <hr>
+        <div class="single_video"> 
+            <!-- <a herf="./video_peformer/watching_videos.html"> -->
+            <a href="{{ url_for('static', filename = 'video/手臂.mp4') }}"><img class="cover" src="{{ url_for('static', filename = 'img/手臂.png') }}" alt="视频01"></a>
+            <!-- </a> -->
+            <div class="introduction">
+                <a href="{{ url_for('static', filename = 'video/手臂.mp4') }}"><h1>自由泳手臂动作技巧</h1></a>
+                <br>
+                <h3 class="intro_text">自由泳手臂动作技巧是依次进行长划、拉水、推水和恢复，确保手臂在水中充分伸展，并在水下完成有力的拉推动作，同时在空中迅速恢复以减少阻力。</h3>
+            </div>
+        </div>
+
+        <hr>
+        <div class="single_video"> 
+            <!-- <a herf="./video_peformer/watching_videos.html"> -->
+            <a href="{{ url_for('static', filename = 'video/腿部.mp4') }}"><img class="cover" src="{{ url_for('static', filename = 'img/腿部.png') }}" alt="视频01"></a>
+            <!-- </a> -->
+            <div class="introduction">
+                <a href="{{ url_for('static', filename = 'video/腿部.mp4') }}"><h1>自由泳腿部动作技巧</h1></a>
+                <br>
+                <h3 class="intro_text">自由泳腿部动作技巧是进行连续的、快速的、对称的踢腿，以脚踝为支点，大腿驱动，小腿鞭打，形成流畅的椭圆形状，以提供持续推进力和良好的身体稳定性。</h3>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+/* 字体的颜色 */
+.lettertype{
+    color: rgb(0, 195, 255); 
+    font-size: 4em; 
+    font-style: italic; 
+    margin: 20px 0 0 40px; 
+    display: block; 
+}
+
+/* 整体的div */
+.video_type{
+    width:75%;
+    height:auto;
+    /* border: 2px solid black; */
+    margin: 0 auto; /* 上下边距为0，左右边距自动，实现水平居中 */
+    top:10px;
+    position: relative; /* 设置定位上下文 */
+}
+
+/* 单个视频的div */
+.single_video{
+    width: 100%;
+    height:200px;
+    margin: 10px 5px;
+    display: flex;
+    /* border: 2px solid rgb(255, 0, 0); */
+}
+
+/* 封面的img设计 */
+
+a {
+    text-decoration: none; /* 移除下划线 */
+    color: inherit; /* 继承父元素的文本颜色 */
+    padding: 0; /* 清除内边距 */
+    margin: 0; /* 清除外边距 */
+}
+
+a:hover {
+    color: red; /* 鼠标悬停时的颜色 */
+    text-decoration:underline;
+}
+
+.single_video a{
+    height: 100%;
+    width: 25%;
+}
+
+a .cover{
+    height: 100%;
+    width: 100%;
+}
+.cover{
+    height: 100%;
+    width: 25%;
+}
+
+/* 以下是介绍的内容 */
+.introduction{
+    width: 60%;
+    height: 100%;
+    text-align: left; /* 使文本水平靠左对齐 */
+    display: table-cell; /* 将div作为表格单元格显示 */
+    vertical-align: middle; /* 在垂直方向上居中对齐 */
+    margin: 30px auto;
+}
+
+/* 介绍的字体 */
+.intro_text{
+  color: rgba(0, 0, 0, 0.5); /* 设置字体颜色为半透明的黑色 */
+  font-weight: lighter; /* 设置字体为更细一些 */
+}
+
+
+.cover:hover {
+    transform: scale(1.1); /* 放大1.1倍 */
+    transition: transform 0.3s ease; /* 平滑过渡效果 */
+}

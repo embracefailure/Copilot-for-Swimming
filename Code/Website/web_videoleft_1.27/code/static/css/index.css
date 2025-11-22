@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+
+/* 中心的容器，用来放全部的东西 */
+.container {
+    text-align: center;
+    padding-top: 5%;
+}
+
+/* 把边缘和颜色先搞出来 */
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* 顶部有一个间隙 */
+form {
+    margin-top: 20px;
+    
+}
+
+/* 独占一行，可设置宽高 并且设置下边距 */
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* 输入：下边的外距离 内边距为5 边框为1  宽度200 圆角 字居中   */
+input {
+    margin-bottom: 10px;
+    padding: 5px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center; /* 居中对齐 */
+}
+
+/* 按钮 设置真正写字的内边框  设置背景颜色  写字颜色 边界 圆角 触发方式*/
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 悬停之后的背景色会变深 */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ############################### */
+
+body {
+    font-family: Arial, sans-serif;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+#dropZone {
+    width: 400px;
+    height: 200px;
+    border: 3px dashed #007bff;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #007bff;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;  /* 给 DropZone 和标题之间留些空间 */
+}
+
+#dropZone.hover {
+    border-color: #0056b3;
+    background-color: #e9f5ff;
+}
+
+#fileInput {
+    display: none;
+}
+
+#status {
+    margin-top: 20px;
+    font-size: 16px;
+    color: green;
+}
+
+.upload{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;  /* 居中 */
+    width: fit-content;  /* 让 .upload 容器的宽度适应内部内容 */
+    padding: 20px;  /* 添加一些内边距 */
+    text-align: center;  /* 确保文本在内部居中 */
+}

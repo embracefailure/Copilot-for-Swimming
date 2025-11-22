@@ -1,0 +1,190 @@
+/* 主页的css */
+/* body的设置 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    box-sizing: border-box;
+}
+
+
+/* nav模块的设置 */
+.nav{  width:100%; overflow:hidden; height:44px; background:#5ed2f2;}
+.nav a{ padding:12px 40px; line-height:44px; color:#FFF; font-size:16px;text-decoration: none;  }
+.nav a:hover{ background:#00bbff; color:#ffffff;}
+.nav .on{ background:#549cef; color:#ffffff;}
+
+/* 以下是滚动照片窗口的一些应用 */
+* {
+    margin: 0;
+    padding: 0
+}
+
+.topest{
+    position:static;
+    top: 10px; /* 距离顶部10像素 */
+    right: 10px; /* 距离右侧10像素 */
+    width: 100%;
+    height: auto;
+}
+
+/* 外层的div */
+.box {
+    width: 100%;
+    height: 300px;
+    border: 1px solid #ccc;
+    margin: 100px auto;
+    padding: 5px;
+    /* background-image: url(./picture/仰泳.jpg);
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat; 
+    filter: blur(10px); */
+}
+
+
+
+/* 内层的div */
+.inner{
+    width: 500px;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    margin-left: 35%;
+}
+/* 内层的图片设计 */
+.inner img{
+    width: 500px;
+    height: 300px;
+    vertical-align: top
+}
+/* 无序列表 照片 */
+.turn {
+    width: 1000%;
+    position: absolute;
+    list-style: none;
+    left:0;
+    top: 0;
+}
+/* 列表中的元素 */
+.inner li{
+    float: left;
+}
+
+/* 按钮有序列表 */
+ol {
+    position: absolute;
+    height: 20px;
+    right: 20px;
+    bottom: 20px;
+    text-align: center;
+    padding: 5px;
+}
+
+/* 底下的数字导览框 */
+ol li{
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    background-color: #fff;
+    margin: 5px;
+    cursor: pointer;
+}
+ol .current{
+    background-color: red;
+}
+
+
+/* 底下的按钮 */
+#arr{
+    display: none;
+}
+#arr span{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    margin-top: -20px;
+    background: #fff;
+    cursor: pointer;
+    line-height: 40px;
+    text-align: center;
+    font-weight: bold;
+    font-family: '黑体';
+    font-size: 30px;
+    color: #000;
+    opacity: 0.5;
+    border: 1px solid #fff;
+}
+#arr #right {
+    right: 5px;
+    left: auto;
+}
+
+/* -------------------------以下是核心部分的代码----------------------------- */
+.mainpart {
+    width: 100%;
+    display: flex;
+}
+
+.mainpart_middle {
+    width: 70%;
+    float: left;
+    border-left-style: groove;
+    border-right-style: groove;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-color: #e2cdcd;
+}
+
+.show_content {
+    margin: 80px 10%;
+}
+
+.mainpart_left {
+    width: 15%;
+    float: left;
+    background-color: #93dcf7;
+}
+
+.mainpart_right {
+    width: 15%;
+    background-color: #93dcf7;
+    float: left;
+}
+
+p {
+    font-family: '宋体', sans-serif; 
+    font-size: 20px; 
+    letter-spacing: 2px; 
+    line-height: 1.6; 
+    text-indent: 2em; /* 首行缩进两个字符 */
+}
+
+
+.logo{
+    margin-left: 0;
+    margin-top: 0;
+}
+
+/* 上层相对定位不行的话直接在下层用绝对定位就好了 */
+.button{
+    position: absolute; /* 使用绝对定位 */
+    top: 15px; /* 距离底部10像素 */
+    right: 10px; /* 距离右侧10像素 */
+    background: rgb(0, 165, 253);
+    border-color: rgb(0, 165, 253);
+    outline: none;
+    cursor: pointer;
+    width: 7rem;
+    height: 70px;
+    color: #fff;
+    font-size: 1.2rem;
+}
